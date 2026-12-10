@@ -1,5 +1,5 @@
 """
-Context store — the "learn about Gabriel over time" layer from PLAN.md
+Context store — the "learn about Akinus21 over time" layer from PLAN.md
 section 5. Separates distilled, queryable facts (entity_facts,
 preferences) from an append-only raw feed (raw_observations), same
 split as email-triage's learnings.md / corrections.log pattern.

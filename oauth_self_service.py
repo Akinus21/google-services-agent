@@ -8,7 +8,7 @@ Flow:
   1. Something (a scheduled refresh check, or a failed API call) detects
      invalid_grant and calls notify_reauth_needed(), which pushes an ntfy
      link to /oauth/authorize.
-  2. Gabriel taps the link on his phone/laptop (must be reachable — see
+  2. Akinus21 taps the link on his phone/laptop (must be reachable — see
      PUBLIC_BASE_URL note below).
   3. /oauth/authorize redirects to Google's consent screen.
   4. Google redirects back to /oauth/callback with an auth code.

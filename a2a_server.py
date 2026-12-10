@@ -164,7 +164,7 @@ def agent_card_route():
     return jsonify({
         "name": f"google-services-agent ({HOST_LABEL})",
         "description": (
-            "Autonomous personal assistant A2A service — holds Gabriel's Google "
+            "Autonomous personal assistant A2A service — holds Akinus21's Google "
             "account access and can either execute specific named tools directly, "
             "or be given a natural-language task via run_task and decide the "
             "steps itself. Accumulates a context store of learned facts/"

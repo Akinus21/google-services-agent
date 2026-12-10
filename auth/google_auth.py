@@ -3,7 +3,7 @@ Google OAuth token loading and refresh for google-services-agent.
 
 Reads a token.json produced by the ONE-TIME interactive consent flow
 (see README.md for the exact command — this must be run manually by
-Gabriel, in a browser; it cannot be performed by an agent). Once
+Akinus21, in a browser; it cannot be performed by an agent). Once
 token.json exists, this module handles silent refresh from then on —
 no further interaction needed unless scopes change.
 """

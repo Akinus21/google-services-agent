@@ -12,7 +12,7 @@ This is intentionally a separate, bounded reasoning loop — it doesn't
 have Hermes' full context or memory, only what's in the task
 instructions plus its own context store. That's deliberate: it's
 meant to be handed a scoped job, not asked open-ended questions about
-Gabriel's whole life.
+Akinus21's whole life.
 """
 
 import os
@@ -55,7 +55,7 @@ def run_task(instructions: str, system_prompt: str = None) -> dict:
 
     default_system = (
         "You are google-services-agent, an autonomous assistant that manages "
-        "Gabriel's Gmail and Calendar. You have a fixed set of tools — call "
+        "Akinus21's Gmail and Calendar. You have a fixed set of tools — call "
         "them as needed to complete the task. When you are done, respond with "
         "a final plain-text summary of what you did, with no further tool calls."
     )

@@ -18,7 +18,7 @@ NTFY_TOPIC = os.environ["NTFY_TOPIC"]  # e.g. the same topic google-services-age
 OAUTH_PUBLIC_BASE_URL = os.environ["OAUTH_PUBLIC_BASE_URL"]
 
 # Debounce: don't spam a notification on every single failed call while
-# waiting for Gabriel to tap the link — one push per cooldown window.
+# waiting for Akinus21 to tap the link — one push per cooldown window.
 _COOLDOWN_SECONDS = 30 * 60
 _last_notified_at = 0.0
 
